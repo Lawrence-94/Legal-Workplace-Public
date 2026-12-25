@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": ".agents/skills/amazon-marketplace-compliance/SKILL.md",
+      "sha256": "1a715f0ed9dd033d20eb75b9a963168533e4281f5df4da6b0bae05f3817a6a5d"
+    },
+    {
+      "path": ".agents/skills/commercial-service-contracts/SKILL.md",
+      "sha256": "07ece2f39dff491878846135797ab0be7f645ef8ffa19465ada0cad712f3833b"
+    },
+    {
+      "path": ".agents/skills/distribution-agreement/SKILL.md",
+      "sha256": "c6796fa8ef5741729a059a41b5ac458c8472a16c1be5d2d50d4e3df0552689b9"
+    },
+    {
+      "path": ".agents/skills/docx-tools/SKILL.md",
+      "sha256": "294e32b6366f4318f45f28d5010d6d3a471baf80148c582c9df8faf6be8ea811"
+    },
+    {
+      "path": ".agents/skills/docx-tools/references/cli-reference.md",
+      "sha256": "43d223b884f125b11844d4577ffac95e0206e4bb492eb9f67ad8822b7e5a405b"
+    },
+    {
+      "path": ".agents/skills/docx-tools/references/dual-pool-workflow.md",
+      "sha256": "c380661f45d43790a35e043f7b5a2482f6b1cd27739987a3a878be02157a2136"
+    },
+    {
+      "path": ".agents/skills/ecommerce-marketing-compliance/SKILL.md",
+      "sha256": "c238ebdc910921ac615a0ea01f37875898c82acbaf6f1c0c33066570cde07bf5"
+    },
+    {
+      "path": ".agents/skills/legal-memo-and-matters/SKILL.md",
+      "sha256": "d221eb3e8fb45491feaedf2321fe0805acb242a5a405e9f4179684a8e9936c38"
+    },
+    {
+      "path": ".agents/skills/legal-translation/SKILL.md",
+      "sha256": "b376de3edf640926536c5ba615fc318c96c7bd1df6c7c9416db2e015775d9541"
+    },
+    {
+      "path": ".agents/skills/overseas-employment-and-contractors/SKILL.md",
+      "sha256": "b057dbe1af2f5e8de0d36acbc55420eb9290f1c117995d94a4094a933e6c2f49"
+    },
+    {
+      "path": ".agents/skills/product-regulatory-compliance/SKILL.md",
+      "sha256": "55c6302cb7ca8c4db21bc49fd720cd8c94e65861a1b1394ce9f3ea17489b3770"
+    },
+    {
+      "path": ".agents/skills/trade-competition-risk/SKILL.md",
+      "sha256": "fedd45c6c573359023c53775c886a11ba7ca463ec9cf5afbdf8d116eab87fcc2"
+    },
+    {
+      "path": ".agents/skills/website-policies/SKILL.md",
+      "sha256": "6b4a91ab714679357fc5689d1ffd7ea35e1ee89526fac22348e69a0ea5c56b94"
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".githooks/pre-commit",
+      "sha256": "bb1b7088506e9ab6a85060d8487265e0e335c40fdabf05f574fba929ca896ba3"
+    },
+    {
+      "path": ".githooks/pre-push",
+      "sha256": "0c12e9ef294ad11bcfe5d8ea51c224c8f97238137373c83686e8a4ca7f63399b"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "fa623198c12eb04716f683aa102d6b17ecb36a12824f7319208d437577ba334c"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "867d6c920d829b296bdfc9bf8ebfbb9d0f8ee8f61ab8c17a225b137c3ff91935"
+    },
+    {
+      "path": "PUBLIC_RELEASE.md",
+      "sha256": "7eacfe51e1632829946103e312ca1e676bb506c20f1723008d851d106b61af03"
+    },
+    {
+      "path": "README.md",
+      "sha256": "10b4938c0f49f4fd30f452bd7baa2d3091a10348eba6434bbfba39397fdf851f"
+    },
+    {
+      "path": "examples/distribution-review.example.md",
+      "sha256": "27910cc7ad1d2fc96c2cf3983bddd182875e97b5a15a131cf7c923d3f1de7479"
+    },
+    {
+      "path": "inbox/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "knowledge/company-profile.example.md",
+      "sha256": "c5e1d178790ef2a2ca2ee0296600b0ba10d271eb5aeb6ec4d6b3eebe29a0aba0"
+    },
+    {
+      "path": "knowledge/glossary.md",
+      "sha256": "f3fdd8ad8e75226a669eeddfdd0e7d9c41575d6b537cd6b77730e09413a007f1"
+    },
+    {
+      "path": "knowledge/playbooks/amazon-playbook.md",
+      "sha256": "dc2570a7533aa5b0158fee1a4a52e9555febb453a5d9218f06d76dcfe7cd2b6e"
+    },
+    {
+      "path": "knowledge/playbooks/commercial-procurement-playbook.md",
+      "sha256": "85e3df7cf41221a27e90412f2b1edc6ee73e1b96e35dce02e41d56262588ba65"
+    },
+    {
+      "path": "knowledge/playbooks/distribution-playbook.md",
+      "sha256": "6d563bb4513503e9807cab53fc6228072e900bcfa36b141761b3f4a8f765df60"
+    },
+    {
+      "path": "knowledge/playbooks/employment-contractor-playbook.md",
+      "sha256": "005f6c25ad68229cd80ee463d114d242fba03320922c408a16304e131202022a"
+    },
+    {
+      "path": "knowledge/playbooks/marketing-ugc-playbook.md",
+      "sha256": "5e3f3b67b4909d324afb0e338b562c0a1fed8902778fa57e8fc961ad6165f1d7"
+    },
+    {
+      "path": "knowledge/playbooks/policies-playbook.md",
+      "sha256": "14eb646cc8a0024f0d91786320fd4757b883dffa455bbb92caeb214f1afee66d"
+    },
+    {
+      "path": "knowledge/playbooks/product-compliance-playbook.md",
+      "sha256": "0dfabd94fc3f35630951d2a1adb2928975186341adbfcb2e246a42bd00d6d995"
+    },
+    {
+      "path": "knowledge/playbooks/trade-competition-playbook.md",
+      "sha256": "2b33f63815ca3e4729879f01c98a14be49a51bd91216069c918a79f451892f94"
+    },
+    {
+      "path": "knowledge/redaction-terms.example.txt",
+      "sha256": "43371a6bfe976ca17254e5c660597e8546a0639e2fee53124f8e4351076822b1"
+    },
+    {
+      "path": "knowledge/regulatory-tracker.md",
+      "sha256": "15378adae75ee67a97eced1cfeca1d3d12424ce273e494246aa004c85a96183f"
+    },
+    {
+      "path": "matters/_TEMPLATE/01_source/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "matters/_TEMPLATE/02_work/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "matters/_TEMPLATE/03_output/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "matters/_TEMPLATE/_key-terms.template.csv",
+      "sha256": "9adbc175e1f86a02bdc1748b796de3c2145e943a2479ed6ba0b9e1654505de7a"
+    },
+    {
+      "path": "matters/_TEMPLATE/_register.template.csv",
+      "sha256": "87edc42229aae3ff121634bd6556250814c18e0ad098c9fcabbaf9b13fd090de"
+    },
+    {
+      "path": "templates/contracts/exampleco-master-distribution-agreement.docx",
+      "sha256": "0d9573193d6d7acb7fc8684d72264b17460acbffc8b7b51d2996d834d8288701"
+    },
+    {
+      "path": "templates/contracts/exampleco-master-distribution-agreement.md",
+      "sha256": "d180fa9d56a0ca0a65bb3772ffab1855f00f6bf7019e7ffe1efab23e9e3a7ec1"
+    },
+    {
+      "path": "templates/contracts/exampleco-us-employment-delegation-of-authority.docx",
+      "sha256": "406e31bf2c71c1d88681362f65485de6c94fdc3b5bf1167a880aef2570606596"
+    },
+    {
+      "path": "templates/contracts/exampleco-us-employment-delegation-of-authority.md",
+      "sha256": "502a45210c3464123055d5611ae5701a35faca061c810567c0dc98262aacb31d"
+    },
+    {
+      "path": "templates/contracts/exclusive-distribution-agreement.md",
+      "sha256": "8c1d95ffe083ba95199e602bc45a68b1f9a163491249bb9a673bfea127063ea1"
+    },
+    {
+      "path": "templates/contracts/influencer-agreement.md",
+      "sha256": "217f566de22ade220066b4b262fbafce5710d991dd3e3b68c56d76bb61bff5c8"
+    },
+    {
+      "path": "templates/contracts/non-exclusive-distribution-agreement.md",
+      "sha256": "b5441168f5e476210f7f69cd0f20c4d100b5b16b00266eaec9d5240a47dcd40d"
+    },
+    {
+      "path": "templates/contracts/ugc-license-request.md",
+      "sha256": "bf260e9109447ade7c30b5e42f288e4d4fbce1292697ba065e21e976ab0acd74"
+    },
+    {
+      "path": "templates/memo/buy-side-contract-review-template.md",
+      "sha256": "d3aa42588a63ea4c24f1454b8617dee3b9b99b82bf50ac5f46fc2b4bcd540830"
+    },
+    {
+      "path": "templates/memo/contract-review-report-template.md",
+      "sha256": "67862d763fc5f02170fd6e3464b84a3021522147034b81b2df98c617990f7234"
+    },
+    {
+      "path": "templates/memo/employment-contractor-review-template.md",
+      "sha256": "661ad5f3a31e27ec6ab839beb4d7309af63f08f45f45e769d1d16f8a852e47f1"
+    },
+    {
+      "path": "templates/memo/legal-memo-template.md",
+      "sha256": "8b1bb69b3f24e9ccc98b71c69ff1199b3d93c4b2d20cd26e6078beaa6f0a8e8d"
+    },
+    {
+      "path": "templates/memo/marketing-review-template.md",
+      "sha256": "2ae16f192ac57b8dc10eab7cf0840cbba8e380b7d6f47d8def00a6b7998e71d9"
+    },
+    {
+      "path": "templates/policies/cookie-policy.md",
+      "sha256": "b69e847171089a7f1edc07a9df4afda42408406562935848676a9a6686933bb7"
+    },
+    {
+      "path": "templates/policies/privacy-policy.md",
+      "sha256": "e826e9acc76dc90455ee8b50c211aefc1dff577c14ca0a42bb728c2db550415b"
+    },
+    {
+      "path": "templates/policies/returns-refunds.md",
+      "sha256": "28e758bf541b3602e15f8546ec04883daf4251c81e59d707fe3debf90f9c502d"
+    },
+    {
+      "path": "templates/policies/shipping.md",
+      "sha256": "48b6ce530abc43bca8d4953f594848529cd395efdfad9bf268c7731fed049222"
+    },
+    {
+      "path": "templates/policies/terms-of-sale.md",
+      "sha256": "159dad08ff2ed151eed607fb20f5d345ce4f5de21313ab185daa49011eb912f3"
+    },
+    {
+      "path": "templates/policies/warranty.md",
+      "sha256": "478b0eb83dfe10b5809ad0fab99a9355977f63e2c4e96127d64a75b7fd0bb034"
+    },
+    {
+      "path": "templates/translation-note-template.md",
+      "sha256": "f11fa7e8aca9bb765848b858241d1f0e07be3adfe93c7ea82e6890bdfa43caeb"
+    },
+    {
+      "path": "tools/check-workspace.mjs",
+      "sha256": "80aafd7a7a32210b4d8a3eb3b2d073352aa77b9356c46475442ffceb954d91d3"
+    },
+    {
+      "path": "tools/compare.mjs",
+      "sha256": "e6658c0aa3a7ef15f225bf07f8262abc59bc671e53235ccd25547d834d80b87b"
+    },
+    {
+      "path": "tools/contract-lint.mjs",
+      "sha256": "d698bd2cc7d2c2873c058c4913931d59c3809b9172b2e84cccdae6b505d68f04"
+    },
+    {
+      "path": "tools/docx-redline.mjs",
+      "sha256": "52d2d3e84ca174c66d8d29278d529c06ad332a54219b7216f28816dd2f4f71e2"
+    },
+    {
+      "path": "tools/docx-translate.mjs",
+      "sha256": "c20d29e20d1048f74e5d9ab0f0ffdbad59567c41c81cbd1f031a20485c989784"
+    },
+    {
+      "path": "tools/docx2md.mjs",
+      "sha256": "5ebf059733c8053d10b2710d77c4f4d692eb64127abd80d8445f6dd8ef34a710"
+    },
+    {
+      "path": "tools/gemini-bridge.mjs",
+      "sha256": "0d5a42977ec1e408a842cc538a25e67bdd9ff3b1fe618556eedab11cbfc70e42"
+    },
+    {
+      "path": "tools/legal.mjs",
+      "sha256": "5083fd1e817bd8bb5b5fc6af9848c5abef8c446fd2fc2c4945ddd6e3431ad86b"
+    },
+    {
+      "path": "tools/matter.mjs",
+      "sha256": "5a1336ac6029a229ae79be90c3f5379fc1ee094415f0f7d18fd4a9add7342422"
+    },
+    {
+      "path": "tools/md2docx.mjs",
+      "sha256": "73e751a8ebdd19a9f59a78dfc20dad9c74592dddecd33436c54642af3fa0d447"
+    },
+    {
+      "path": "tools/ocr.mjs",
+      "sha256": "dab623ceb9be9d48be150b2381d60f655794f436c48735ac1fa837db948e40b1"
+    },
+    {
+      "path": "tools/package-lock.json",
+      "sha256": "5b824038415988f4d4aae412407c431676e948aebe8d24e6f79b8328535a7f80"
+    },
+    {
+      "path": "tools/package.json",
+      "sha256": "33e9af521d199cc70caff141d266a5a341476cf184e7c49ad8238ee1525e848a"
+    },
+    {
+      "path": "tools/pdf2text.mjs",
+      "sha256": "42673a8a95848de827a70a89fb4ec25fdf44dd21276a3947f58ad58e5e7d4438"
+    },
+    {
+      "path": "tools/playbook-query.mjs",
+      "sha256": "8cbb5a4ab73dc6250ab5ca12e388b7f839ac224b70405869d44a941bcdd8135a"
+    },
+    {
+      "path": "tools/public-release-guard.mjs",
+      "sha256": "bf2c881d37d0727ec9121b6ddd0852f19c7e9569f9222cee3ac881e2af9b7c2d"
+    },
+    {
+      "path": "tools/redact.mjs",
+      "sha256": "366ecaff1f281e6c9e94ca37a5617e9d6c8a4e2bf99d56cc9cdccabde0d5540c"
+    },
+    {
+      "path": "tools/redline.mjs",
+      "sha256": "676bfd0b1c97d57bfd32a48c5d41bfdaac5d4a7babfe264c772de019889e00b4"
+    },
+    {
+      "path": "tools/setup-ocr.mjs",
+      "sha256": "a5f9c9c9354d9c4af26a70c49ef6373dde55e9014a01998b741c020d24cd52ba"
+    },
+    {
+      "path": "tools/test/fixtures/fixture.docx",
+      "sha256": "0db1fd3d92db596bdf8c2e1748b5d5ccf732fd250a773078e83a80c219b4c29b"
+    },
+    {
+      "path": "tools/test/fixtures/fixture.pdf",
+      "sha256": "592ab3a406b9f1bb925b5ce4b9a8a7565f5dd424850ffa549276794ada2a24b3"
+    },
+    {
+      "path": "tools/test/fixtures/fixture.png",
+      "sha256": "06f6a93e5998626128efe16714281bed9be5d59ba38aeeb06f78a40f5cdcd0c6"
+    },
+    {
+      "path": "tools/test/fixtures/fixture_v2.docx",
+      "sha256": "4dd5361a43695933c52236e23d865cc48201fe1cfa7cc476311d0b3c3de4395c"
+    },
+    {
+      "path": "tools/test/make-fixtures.mjs",
+      "sha256": "ef4ac01661f05d3a3fabfb26bba766d547972ec6a9c3a472c7467f5fe0a4494f"
+    },
+    {
+      "path": "tools/test/run-tests.mjs",
+      "sha256": "2af179bdc9710e17b409639bc4d0d68f4240857ff6bf092eea58912e4c718715"
+    }
+  ]
+}

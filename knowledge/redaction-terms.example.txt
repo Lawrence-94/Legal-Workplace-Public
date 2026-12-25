@@ -1,0 +1,13 @@
+# Public fictional demo only. Do not insert real data here.
+# 本地脱敏词表配置（Redaction Terms）
+# 说明：
+# 1. 每行写一个需要强制替换的敏感名称，可用竖线 "|" 指定类别占位符前缀，如：
+#    Gulf Home Tech LLC|PARTY
+#    SmartBot Robotics Co., Ltd.|SELF
+#    Robovac X9 Pro|PRODUCT
+# 2. 不指定类别时默认使用 [TERM_N]；脚本 redact.mjs 还会自动识别邮箱、电话、IBAN/银行账号（以及加 --amounts 时的金额）。
+# 3. 以 "#" 开头的行为注释，空行会被忽略。请根据真实案件补充后使用，切勿将真实机密客户名单提交至公开仓库。
+
+# 示例条目（按需修改或替换）：
+Sample Distributor Ltd.|PARTY
+Example Bank Account|ACCOUNT
